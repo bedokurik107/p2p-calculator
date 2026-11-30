@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>P2P Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo"><span>P</span> P2P CALCULATOR</div>
+        <div class="header-label">P2P TRADING TOOL</div>
+    </header>
+
+    <main class="container">
+
+        <section class="intro">
+            <div class="subtitle">ВАШ ЛИЧНЫЙ ПОМОЩНИК</div>
+            <h1>P2P <span>Calculator</span></h1>
+            <p>Рассчитай прибыль своей сделки за несколько секунд.</p>
+        </section>
+
+        <section class="calculator">
+
+            <div class="columns">
+
+                <div class="panel buy">
+                    <div class="panel-title">
+                        <span class="dot green"></span>
+                        <div>
+                            <small>ЛЕВЫЙ СТАКАН</small>
+                            <h2>Покупка USDT</h2>
+                        </div>
+                    </div>
+
+                    <label>Сумма покупки в рублях</label>
+                    <div class="input-wrap">
+                        <input id="buyAmount" type="number" placeholder="Например, 10000" min="0" step="any">
+                        <span>RUB ₽</span>
+                    </div>
+
+                    <label>Курс покупки 1 USDT</label>
+                    <div class="input-wrap">
+                        <input id="buyRate" type="number" placeholder="Например, 85" min="0" step="any">
+                        <span>RUB</span>
+                    </div>
+
+                    <div class="calculated">
+                        <small>КУПЛЕНО USDT</small>
+                        <strong id="boughtUsdt">0.00 USDT</strong>
+                    </div>
+                </div>
+
+                <div class="panel sell">
+                    <div class="panel-title">
+                        <span class="dot red"></span>
+                        <div>
+                            <small>ПРАВЫЙ СТАКАН</small>
+                            <h2>Продажа USDT</h2>
+                        </div>
+                    </div>
+
+                    <label>Количество проданных USDT</label>
+                    <div class="input-wrap">
+                        <input id="sellAmount" type="number" placeholder="Например, 117.64" min="0" step="any">
+                        <span>USDT</span>
+                    </div>
+
+                    <label>Курс продажи 1 USDT</label>
+                    <div class="input-wrap">
+                        <input id="sellRate" type="number" placeholder="Например, 95" min="0" step="any">
+                        <span>RUB</span>
+                    </div>
+
+                    <div class="calculated">
+                        <small>ПОЛУЧЕНО РУБЛЕЙ</small>
+                        <strong id="receivedRub">0.00 ₽</strong>
+                    </div>
+                </div>
+
+            </div>
+
+            <section class="result">
+                <div class="result-heading">
+                    <small>РЕЗУЛЬТАТ СДЕЛКИ</small>
+                    <span>АВТОРАСЧЁТ</span>
+                </div>
+
+                <div class="result-row">
+                    <span>Первоначальная сумма</span>
+                    <strong id="initialResult">0.00 ₽</strong>
+                </div>
+
+                <div class="result-row">
+                    <span>Конечная сумма</span>
+                    <strong id="finalResult">0.00 ₽</strong>
+                </div>
+
+                <div class="profit-box">
+                    <small>ЧИСТАЯ ПРИБЫЛЬ</small>
+                    <strong id="profit">0.00 ₽</strong>
+                </div>
+
+                <div class="result-row extra">
+                    <span>Спред</span>
+                    <strong id="spread">0.00%</strong>
+                </div>
+
+                <div class="result-row extra">
+                    <span>Доходность</span>
+                    <strong id="roi">0.00%</strong>
+                </div>
+            </section>
+
+            <button id="reset" type="button">↻ Сбросить значения</button>
+
+        </section>
+
+        <footer>P2P CALCULATOR · ПРОСТОЙ РАСЧЁТ СДЕЛОК</footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
